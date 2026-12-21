@@ -1,0 +1,65 @@
+
+/* Typography refinement */
+body { font-size: 15px; }
+.hero-role { font-size: 22px; }
+.hero-desc { font-size: 14px; }
+.hero-meta span { font-size: 10px; }
+.action { font-size: 10px; }
+.section-id { font-size: 11px; }
+.section-caption { font-size: 11px; }
+.project-number { font-size: 10px; }
+.project-lead { font-size: 19px; }
+.project-description { font-size: 14px; }
+.project-role span { font-size: 10px; }
+.project-role strong { font-size: 13px; }
+.project-keywords span { font-size: 10px; }
+.tech-tags span { font-size: 10px; }
+.detail-box summary,.skill-detail summary { font-size: 10px; }
+.detail-content h4 { font-size: 10px; }
+.detail-content p { font-size: 13px; }
+.career-label { font-size: 10px; }
+.career-current p { font-size: 13px; }
+.career-period { font-size: 11px; }
+.career-row time { font-size: 10px; }
+.career-company h3 { font-size: 16px; }
+.career-company span { font-size: 12px; }
+.career-row p { font-size: 13px; }
+.career-bottom p { font-size: 13px; }
+.about-small { font-size: 10px; }
+.about-copy p:not(.about-small) { font-size: 14px; }
+.record-heading strong { font-size: 12px; }
+.record-heading small { font-size: 12px; }
+.record-action { font-size: 10px; }
+.record-line time { font-size: 10px; }
+.record-line strong { font-size: 13px; }
+.record-line p { font-size: 12px; }
+.award-feature span { font-size: 10px; }
+.award-feature strong { font-size: 14px; }
+.award-feature p { font-size: 12px; }
+.skill-preview > span { font-size: 10px; }
+.skill-preview p { font-size: 12px; }
+.skill-preview-tags i { font-size: 10px; }
+.skill-table span { font-size: 13px; }
+.skill-table b { font-size: 11px; }
+.skill-level-note { font-size: 11px; }
+.contact-copy > p { font-size: 14px; }
+.contact-data div { font-size: 12px; }
+.contact-data span { font-size: 10px; }
+.contact-card-top { font-size: 9px; }
+.contact-card-bottom { font-size: 8px; }
+
+@media(max-width:560px) {
+    .hero-desc { font-size: 13px; }
+    .section-caption { font-size: 9px; }
+    .project-description { font-size: 13px; }
+    .project-role strong { font-size: 12px; }
+    .career-row time { font-size: 9px; }
+    .career-company h3 { font-size: 13px; }
+    .career-company span { font-size: 11px; }
+    .career-row p { font-size: 11px; }
+    .about-copy p:not(.about-small) { font-size: 13px; }
+    .record-line strong { font-size: 12px; }
+    .record-line p { font-size: 11px; }
+    .skill-table span { font-size: 12px; }
+    .contact-copy > p { font-size: 13px; }
+}
