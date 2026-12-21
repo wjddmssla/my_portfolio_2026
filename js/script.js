@@ -25,7 +25,7 @@ if (menu && nav) {
     });
 }
 
-const revealTargets = document.querySelectorAll(".reveal");
+// 스크롤 등장 애니메이션 (JS가 없으면 내용은 그대로 보입니다)
 if ("IntersectionObserver" in window) {
     const revealObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach((entry) => {
@@ -34,11 +34,21 @@ if ("IntersectionObserver" in window) {
                 observer.unobserve(entry.target);
             }
         });
-    }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+    }, { threshold: 0.08, rootMargin: "0px 0px -35px 0px" });
 
-    revealTargets.forEach((target) => revealObserver.observe(target));
-} else {
-    revealTargets.forEach((target) => target.classList.add("is-visible"));
+    const reveal = (selector, stagger) => {
+        document.querySelectorAll(selector).forEach((target) => {
+            target.classList.add("reveal");
+            if (stagger) {
+                target.classList.add("stagger");
+                [...target.children].forEach((child, index) => child.style.setProperty("--i", index));
+            }
+            revealObserver.observe(target);
+        });
+    };
+
+    reveal(".section-top, .about-grid > *, .live-photo-board, .live-copy, .work-intro, #work .actions, .career-head > .action, .contact-title, .contact-copy", false);
+    reveal(".work-buttons, .record-column, .career-list, .skill-list, .contact-list", true);
 }
 
 document.querySelectorAll("details").forEach((detail) => {
